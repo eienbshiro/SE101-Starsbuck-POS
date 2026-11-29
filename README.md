@@ -1,2 +1,2 @@
-# SE102-Starsbuck-POS
-Starsbuck Point of Sales System for Software Engineering 2 Course Final Project
+# SE101-Starsbuck-POS
+Starsbuck Point of Sales System for Software Engineering 1 Course Final Project
